@@ -102,14 +102,6 @@ Para utilizar a aplicação é necessário possuir uma **API Key do Google Gemin
 
 ---
 
-## 📸 Preview
-
-<p align="center">
-  <img src="assets/preview.png" alt="Preview do Projeto">
-</p>
-
----
-
 ## 📚 Aprendizados
 
 Durante o desenvolvimento deste projeto foram praticados conceitos como:
